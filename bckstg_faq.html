@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCKSTG.CO — FAQ</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --black:#111111;--white:#F5F2EE;--pink:#E8427C;--orange:#F07A35;--light:#E8E4DF; }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--white);color:var(--black);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;}
+
+  .nav{background:var(--black);padding:20px 60px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .nav-logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);}
+  .nav-logo span{color:var(--pink);}
+  .nav-logo em{color:var(--orange);font-style:normal;}
+  .nav-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .nav-links a{color:rgba(245,242,238,0.6);text-decoration:none;font-size:13px;letter-spacing:1px;transition:color 0.2s;}
+  .nav-links a:hover,.nav-links a.active{color:var(--pink);}
+
+  .hero{background:var(--black);color:var(--white);padding:80px 60px 64px;}
+  .hero-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .hero-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:20px;}
+  .hero-title em{color:var(--pink);font-style:italic;}
+  .hero-sub{font-size:15px;color:rgba(245,242,238,0.6);max-width:480px;font-weight:300;}
+
+  .section{padding:80px 60px;max-width:820px;margin:0 auto;}
+
+  .faq-item{border-bottom:1px solid #DDD;padding:28px 0;}
+  .faq-item:first-child{border-top:1px solid #DDD;}
+  .faq-q{font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:14px;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;}
+  .faq-q .toggle{color:var(--pink);font-size:22px;flex-shrink:0;transition:transform 0.3s;}
+  .faq-a{font-size:14px;color:#555;line-height:1.8;max-width:680px;}
+  .faq-tag{display:inline-block;background:var(--pink);color:white;font-size:10px;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;border-radius:20px;margin-bottom:10px;font-weight:600;}
+
+  .footer{background:var(--black);color:var(--white);padding:40px 60px;text-align:center;}
+  .footer-logo{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:8px;}
+  .footer-logo span{color:var(--pink);}
+  .footer-logo em{color:var(--orange);font-style:normal;}
+  .footer-sub{font-size:12px;color:rgba(245,242,238,0.4);}
+
+  @media(max-width:768px){.nav,.hero,.section,.footer{padding-left:28px;padding-right:28px;}.nav{padding-top:16px;padding-bottom:16px;}}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <div class="nav-links">
+    <a href="bckstg_portfolio.html">Início</a>
+    <a href="bckstg_faq.html" class="active">FAQ</a>
+    <a href="bckstg_processo.html">Processo</a>
+    <a href="bckstg_nichos.html">Nichos</a>
+    <a href="bckstg_persona.html">Persona</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <p class="hero-label">Dúvidas frequentes</p>
+  <h1 class="hero-title">Tudo que você<br><em>precisa saber.</em></h1>
+  <p class="hero-sub">Respondemos as perguntas mais comuns antes de você precisar perguntar.</p>
+</div>
+
+<div class="section">
+
+  <div class="faq-item">
+    <div class="faq-q">Vocês atendem fim de semana? <span class="toggle">+</span></div>
+    <span class="faq-tag">Horários</span>
+    <p class="faq-a">Nosso atendimento acontece de segunda a sexta. Aos sábados, reservamos o período da manhã para confirmações da semana seguinte, garantindo que tudo esteja organizado antes de a semana começar. É o nosso jeito de manter a qualidade sem deixar nada passar.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Quais horários vocês atendem? <span class="toggle">+</span></div>
+    <span class="faq-tag">Horários</span>
+    <p class="faq-a">Trabalhamos em horário comercial e flexível, de acordo com a agenda do cliente. Por exemplo, de segunda a sexta das 10h às 18h, ou no período da tarde, das 14h às 20h. A ideia é que o horário faça sentido pra sua rotina, e não o contrário.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Como funciona o pagamento? <span class="toggle">+</span></div>
+    <span class="faq-tag">Financeiro</span>
+    <p class="faq-a">O pagamento é via PIX. Quando o cliente faz o requerimento de contrato, a gente também faz o nosso. Nossa forma de pagamento se adapta às necessidades de cada cliente, e tudo fica bem claro antes de qualquer coisa começar.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Vocês têm período de férias? <span class="toggle">+</span></div>
+    <span class="faq-tag">Equipe</span>
+    <p class="faq-a">Sim, temos. Mas aqui tem um diferencial importante: nossa equipe trabalha com suporte interno. Isso significa que sempre que uma de nós entra em férias, outra cobre com a mesma qualidade. A gente tem treinamento entre si justamente pra que o cliente não sinta nenhuma queda no serviço.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Posso contratar para uma demanda pontual? <span class="toggle">+</span></div>
+    <span class="faq-tag">Contratos</span>
+    <p class="faq-a">Trabalhamos com pacotes mensais fixos, pois acreditamos que a consistência é o que gera resultado real. Mas se você quiser entender melhor antes de fechar, a gente bate um papo sem compromisso pra entender se faz sentido pra você.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Vocês atendem qualquer nicho? <span class="toggle">+</span></div>
+    <span class="faq-tag">Atuação</span>
+    <p class="faq-a">Sim! Atendemos profissionais de saúde, beleza, tattoo e empreendedores em geral. O que muda entre os nichos é a abordagem: adaptamos a comunicação e os processos pra que cada cliente tenha uma experiência personalizada e que faça sentido pra sua área.</p>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">Como funciona o início do trabalho juntos? <span class="toggle">+</span></div>
+    <span class="faq-tag">Processo</span>
+    <p class="faq-a">Começa com uma conversa. A gente entende sua rotina, suas dores e o que você precisa. Depois, monta uma proposta personalizada, alinha tudo em contrato e só então começa. Sem pressa, sem surpresa.</p>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <p class="footer-sub">@bckstg.co · @brurescer · @tati.inked · @jujumoriorg</p>
+</div>
+
+</body>
+</html>

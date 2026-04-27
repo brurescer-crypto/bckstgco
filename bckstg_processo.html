@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCKSTG.CO — Contrato e Processo</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#111111;--white:#F5F2EE;--pink:#E8427C;--orange:#F07A35;--light:#E8E4DF;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--white);color:var(--black);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;}
+
+  .nav{background:var(--black);padding:20px 60px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .nav-logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);}
+  .nav-logo span{color:var(--pink);}
+  .nav-logo em{color:var(--orange);font-style:normal;}
+  .nav-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .nav-links a{color:rgba(245,242,238,0.6);text-decoration:none;font-size:13px;letter-spacing:1px;transition:color 0.2s;}
+  .nav-links a:hover,.nav-links a.active{color:var(--pink);}
+
+  .hero{background:var(--black);color:var(--white);padding:80px 60px 64px;}
+  .hero-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .hero-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:20px;}
+  .hero-title em{color:var(--pink);font-style:italic;}
+  .hero-sub{font-size:15px;color:rgba(245,242,238,0.6);max-width:520px;font-weight:300;line-height:1.7;}
+
+  .section{padding:80px 60px;}
+  .section-alt{background:var(--light);}
+  .section-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .section-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,42px);line-height:1.1;margin-bottom:32px;}
+  .section-title em{color:var(--pink);font-style:italic;}
+
+  .steps{display:grid;gap:0;}
+  .step{display:grid;grid-template-columns:80px 1fr;gap:32px;padding:36px 0;border-bottom:1px solid #DDD;}
+  .step:first-child{border-top:1px solid #DDD;}
+  .step-num{font-family:'DM Serif Display',serif;font-size:48px;color:var(--pink);line-height:1;}
+  .step-content h3{font-family:'DM Serif Display',serif;font-size:22px;margin-bottom:10px;}
+  .step-content p{font-size:14px;color:#555;line-height:1.8;}
+
+  .contract-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:0;}
+  .contract-card{padding:32px 28px;background:var(--white);border:1px solid #DDD;border-radius:4px;}
+  .contract-card h3{font-family:'DM Serif Display',serif;font-size:19px;margin-bottom:12px;}
+  .contract-card p{font-size:13px;color:#666;line-height:1.8;}
+  .contract-icon{font-size:26px;margin-bottom:14px;display:block;}
+
+  .highlight-box{background:var(--black);color:var(--white);padding:48px;border-radius:4px;margin-top:48px;}
+  .highlight-box h3{font-family:'DM Serif Display',serif;font-size:26px;margin-bottom:16px;}
+  .highlight-box p{font-size:14px;color:rgba(245,242,238,0.7);line-height:1.8;max-width:560px;}
+  .highlight-box em{color:var(--pink);font-style:normal;}
+
+  .footer{background:var(--black);color:var(--white);padding:40px 60px;text-align:center;}
+  .footer-logo{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:8px;}
+  .footer-logo span{color:var(--pink);}
+  .footer-logo em{color:var(--orange);font-style:normal;}
+  .footer-sub{font-size:12px;color:rgba(245,242,238,0.4);}
+
+  @media(max-width:768px){
+    .nav,.hero,.section,.footer{padding-left:28px;padding-right:28px;}
+    .nav{padding-top:16px;padding-bottom:16px;}
+    .contract-grid{grid-template-columns:1fr;}
+    .step{grid-template-columns:1fr;}
+    .step-num{font-size:36px;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <div class="nav-links">
+    <a href="bckstg_portfolio.html">Início</a>
+    <a href="bckstg_faq.html">FAQ</a>
+    <a href="bckstg_processo.html" class="active">Processo</a>
+    <a href="bckstg_nichos.html">Nichos</a>
+    <a href="bckstg_persona.html">Persona</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <p class="hero-label">Contrato e processo</p>
+  <h1 class="hero-title">Do primeiro contato<br><em>até a entrega.</em></h1>
+  <p class="hero-sub">A gente acredita que transparência é tudo. Por isso, antes de qualquer coisa começar, você sabe exatamente como funciona cada etapa.</p>
+</div>
+
+<div class="section">
+  <p class="section-label">Como funciona</p>
+  <h2 class="section-title">Passo a passo<br><em>sem mistério.</em></h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-content">
+        <h3>Bate-papo inicial</h3>
+        <p>Tudo começa com uma conversa sem compromisso. Você conta como é o seu dia a dia, o que trava sua rotina e o que você precisa resolver logo. A gente ouve com atenção e entende se faz sentido trabalhar juntos.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-content">
+        <h3>Proposta personalizada</h3>
+        <p>Com base no que você contou, a gente monta uma proposta adequada à sua realidade e ao volume de trabalho que você tem. Sem pacote pronto que não serve pra ninguém: é feito pra você.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-content">
+        <h3>Contrato e alinhamento</h3>
+        <p>Você faz o requerimento de contrato, a gente também faz o nosso. Definimos juntos os canais de atendimento, horários, tom de comunicação e tudo que precisa estar claro antes de começar. Sem surpresa depois.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-content">
+        <h3>Pagamento via PIX</h3>
+        <p>Após a assinatura, o pagamento é realizado via PIX. Nossa forma de pagamento se adapta às necessidades do cliente e tudo fica combinado de forma clara no contrato.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">05</div>
+      <div class="step-content">
+        <h3>A gente assume os bastidores</h3>
+        <p>Com tudo alinhado, a gente entra em ação. Você passa a ter suporte no atendimento, na agenda e no que mais tiver contratado, enquanto foca no que faz de melhor.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section section-alt">
+  <p class="section-label">O contrato</p>
+  <h2 class="section-title">O que fica<br><em>combinado entre a gente.</em></h2>
+
+  <div class="contract-grid">
+    <div class="contract-card">
+      <span class="contract-icon">📋</span>
+      <h3>Escopo do serviço</h3>
+      <p>O que vai ser feito, em quais canais e com qual frequência. Tudo descrito de forma clara pra que não haja mal-entendido durante o trabalho.</p>
+    </div>
+    <div class="contract-card">
+      <span class="contract-icon">📅</span>
+      <h3>Horários e disponibilidade</h3>
+      <p>Os horários de atendimento combinados, alinhados com a agenda do cliente. Comercial, flexível ou estendido: o que fizer mais sentido pra você.</p>
+    </div>
+    <div class="contract-card">
+      <span class="contract-icon">💰</span>
+      <h3>Valor e forma de pagamento</h3>
+      <p>O valor do pacote contratado e a forma de pagamento via PIX. Sem taxa escondida, sem surpresa no boleto.</p>
+    </div>
+    <div class="contract-card">
+      <span class="contract-icon">🔄</span>
+      <h3>Prazo e renovação</h3>
+      <p>O contrato é mensal, com renovação automática. Caso queira encerrar, basta avisar com antecedência combinada. Sem burocracia desnecessária.</p>
+    </div>
+    <div class="contract-card">
+      <span class="contract-icon">🔒</span>
+      <h3>Sigilo e confidencialidade</h3>
+      <p>Todas as informações do seu negócio ficam protegidas. A gente lida com dados sensíveis de clientes e sabe exatamente a responsabilidade que isso representa.</p>
+    </div>
+    <div class="contract-card">
+      <span class="contract-icon">🌴</span>
+      <h3>Férias e cobertura</h3>
+      <p>Quando uma de nós entra em férias, outra cobre com o mesmo padrão de qualidade. Você não sente nenhuma queda no atendimento.</p>
+    </div>
+  </div>
+
+  <div class="highlight-box">
+    <h3>Transparência acima de tudo.</h3>
+    <p>A gente não começa nenhum trabalho sem que tudo esteja <em>100% alinhado</em>. Porque acreditamos que uma parceria de verdade começa com clareza, respeito e combinados bem feitos.</p>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <p class="footer-sub">@bckstg.co · @brurescer · @tati.inked · @jujumoriorg</p>
+</div>
+
+</body>
+</html>

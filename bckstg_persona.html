@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCKSTG.CO — Persona</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#111111;--white:#F5F2EE;--pink:#E8427C;--orange:#F07A35;--light:#E8E4DF;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--white);color:var(--black);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;}
+
+  .nav{background:var(--black);padding:20px 60px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .nav-logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);}
+  .nav-logo span{color:var(--pink);}
+  .nav-logo em{color:var(--orange);font-style:normal;}
+  .nav-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .nav-links a{color:rgba(245,242,238,0.6);text-decoration:none;font-size:13px;letter-spacing:1px;transition:color 0.2s;}
+  .nav-links a:hover,.nav-links a.active{color:var(--pink);}
+
+  .hero{background:var(--black);color:var(--white);padding:80px 60px 64px;}
+  .hero-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .hero-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:20px;}
+  .hero-title em{color:var(--pink);font-style:italic;}
+  .hero-sub{font-size:15px;color:rgba(245,242,238,0.6);max-width:560px;font-weight:300;line-height:1.7;}
+
+  .section{padding:80px 60px;}
+  .section-alt{background:var(--light);}
+  .section-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .section-title{font-family:'DM Serif Display',serif;font-size:clamp(26px,4vw,40px);line-height:1.1;margin-bottom:12px;}
+  .section-title em{color:var(--pink);font-style:italic;}
+  .section-body{font-size:14px;color:#555;max-width:620px;line-height:1.8;margin-bottom:48px;}
+
+  .persona-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;}
+  .persona-card{background:var(--black);color:var(--white);border-radius:4px;overflow:hidden;}
+  .persona-top{padding:32px 28px 24px;border-bottom:1px solid rgba(255,255,255,0.1);}
+  .persona-nicho{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:8px;}
+  .persona-nome{font-family:'DM Serif Display',serif;font-size:28px;margin-bottom:4px;}
+  .persona-desc{font-size:13px;color:rgba(245,242,238,0.6);font-style:italic;}
+  .persona-body{padding:24px 28px;display:flex;flex-direction:column;gap:18px;}
+  .persona-item h4{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--pink);margin-bottom:6px;font-weight:600;}
+  .persona-item p{font-size:13px;color:rgba(245,242,238,0.75);line-height:1.7;}
+  .persona-frase{background:rgba(232,66,124,0.12);border-left:3px solid var(--pink);padding:14px 16px;border-radius:0 4px 4px 0;margin-top:4px;}
+  .persona-frase p{font-style:italic;color:rgba(245,242,238,0.85);}
+
+  .adapt-box{background:var(--black);color:var(--white);padding:56px 60px;text-align:center;}
+  .adapt-box h2{font-family:'DM Serif Display',serif;font-size:clamp(26px,4vw,40px);margin-bottom:20px;}
+  .adapt-box h2 em{color:var(--pink);font-style:italic;}
+  .adapt-box p{font-size:14px;color:rgba(245,242,238,0.65);max-width:560px;margin:0 auto;line-height:1.8;}
+
+  .footer{background:var(--black);color:var(--white);padding:40px 60px;text-align:center;}
+  .footer-logo{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:8px;}
+  .footer-logo span{color:var(--pink);}
+  .footer-logo em{color:var(--orange);font-style:normal;}
+  .footer-sub{font-size:12px;color:rgba(245,242,238,0.4);}
+
+  @media(max-width:768px){
+    .nav,.hero,.section,.footer,.adapt-box{padding-left:28px;padding-right:28px;}
+    .nav{padding-top:16px;padding-bottom:16px;}
+    .persona-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <div class="nav-links">
+    <a href="bckstg_portfolio.html">Início</a>
+    <a href="bckstg_faq.html">FAQ</a>
+    <a href="bckstg_processo.html">Processo</a>
+    <a href="bckstg_nichos.html">Nichos</a>
+    <a href="bckstg_persona.html" class="active">Persona</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <p class="hero-label">Persona de atendimento</p>
+  <h1 class="hero-title">A gente fala<br><em>com quem precisa.</em></h1>
+  <p class="hero-sub">Cada nicho tem um jeito de se comunicar. A gente adapta a persona de atendimento pra cada cliente, porque uma experiência personalizada não é diferencial: é o mínimo que todo profissional merece.</p>
+</div>
+
+<div class="section">
+  <p class="section-label">Quem são eles</p>
+  <h2 class="section-title">Os clientes que<br><em>a gente quer atender.</em></h2>
+  <p class="section-body">Cada persona representa o profissional ideal de cada nicho. São pessoas reais, com dores reais, que precisam de suporte de verdade pra conseguir focar no que amam fazer.</p>
+
+  <div class="persona-grid">
+
+    <div class="persona-card">
+      <div class="persona-top">
+        <div class="persona-nicho">Nicho Tattoo</div>
+        <div class="persona-nome">Lucas, 28 anos</div>
+        <div class="persona-desc">Tatuador autônomo, trabalha em estúdio compartilhado</div>
+      </div>
+      <div class="persona-body">
+        <div class="persona-item">
+          <h4>Realidade</h4>
+          <p>Tem talento de sobra, agenda quase sempre cheia, mas perde clientes porque não consegue responder tudo a tempo. O direct é um caos e ele sente culpa por isso.</p>
+        </div>
+        <div class="persona-item">
+          <h4>O que ele precisa</h4>
+          <p>Alguém que fale com seus clientes com o mesmo cuidado que ele usaria. Que saiba explicar o processo, passar orçamento e confirmar agenda sem ele precisar parar a sessão pra olhar o celular.</p>
+        </div>
+        <div class="persona-frase">
+          <p>"Eu queria só tatuar. Mas fico mais tempo respondendo mensagem do que com a agulha na mão."</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="persona-card">
+      <div class="persona-top">
+        <div class="persona-nicho">Nicho Saúde</div>
+        <div class="persona-nome">Dra. Camila, 34 anos</div>
+        <div class="persona-desc">Psicóloga com consultório próprio, atende online e presencial</div>
+      </div>
+      <div class="persona-body">
+        <div class="persona-item">
+          <h4>Realidade</h4>
+          <p>Cuida das pessoas o dia todo e no fim do expediente ainda precisa responder mensagens, confirmar sessões e lidar com cancelamentos. Chega esgotada e sente que não tem fronteira entre trabalho e vida pessoal.</p>
+        </div>
+        <div class="persona-item">
+          <h4>O que ela precisa</h4>
+          <p>Uma assistente que entenda a delicadeza do seu trabalho, que trate cada paciente com acolhimento e que organize sua agenda sem ela precisar se preocupar com isso.</p>
+        </div>
+        <div class="persona-frase">
+          <p>"Eu cuido da saúde mental dos outros, mas ninguém cuida da organização do meu consultório."</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="persona-card">
+      <div class="persona-top">
+        <div class="persona-nicho">Nicho Beleza</div>
+        <div class="persona-nome">Bia, 31 anos</div>
+        <div class="persona-desc">Esteticista autônoma, atende em estúdio próprio</div>
+      </div>
+      <div class="persona-body">
+        <div class="persona-item">
+          <h4>Realidade</h4>
+          <p>Trabalha sozinha e faz tudo: atende, posta, responde, agenda e ainda faz o serviço. Quer crescer, mas sente que não consegue dar conta de tudo sem perder qualidade.</p>
+        </div>
+        <div class="persona-item">
+          <h4>O que ela precisa</h4>
+          <p>Alguém que assuma o atendimento com leveza e simpatia, que conheça a linguagem do mercado de beleza e que ajude a converter cada mensagem em cliente marcado.</p>
+        </div>
+        <div class="persona-frase">
+          <p>"O meu Instagram bomba, mas eu não consigo responder tudo. Sinto que perco cliente todo dia."</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="persona-card">
+      <div class="persona-top">
+        <div class="persona-nicho">Empreendedor</div>
+        <div class="persona-nome">Rafael, 36 anos</div>
+        <div class="persona-desc">MEI, vende serviços digitais e consultoria</div>
+      </div>
+      <div class="persona-body">
+        <div class="persona-item">
+          <h4>Realidade</h4>
+          <p>Faz tudo sozinho e sabe que isso tá travando o crescimento. Tem clientes, tem demanda, mas não tem processo. Cada atendimento é feito de um jeito diferente.</p>
+        </div>
+        <div class="persona-item">
+          <h4>O que ele precisa</h4>
+          <p>Uma assistente que crie consistência no atendimento, que responda rápido, mande propostas e organize o que ele não consegue mais dar conta sozinho.</p>
+        </div>
+        <div class="persona-frase">
+          <p>"Eu sei o que preciso fazer pra crescer. Só não tenho tempo pra fazer."</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="adapt-box">
+  <h2>A persona muda.<br><em>O cuidado, não.</em></h2>
+  <p>Independente do nicho ou do perfil do cliente, o atendimento da BCKSTG.CO é sempre humanizado, organizado e adaptado. A gente aprende o jeito de cada profissional falar e representa isso com consistência pra cada cliente final.</p>
+</div>
+
+<div class="footer">
+  <div class="footer-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <p class="footer-sub">@bckstg.co · @brurescer · @tati.inked · @jujumoriorg</p>
+</div>
+
+</body>
+</html>

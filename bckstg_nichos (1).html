@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCKSTG.CO — Nichos</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--black:#111111;--white:#F5F2EE;--pink:#E8427C;--orange:#F07A35;--light:#E8E4DF;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--white);color:var(--black);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.6;}
+
+  .nav{background:var(--black);padding:20px 60px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;}
+  .nav-logo{font-family:'DM Serif Display',serif;font-size:22px;color:var(--white);}
+  .nav-logo span{color:var(--pink);}
+  .nav-logo em{color:var(--orange);font-style:normal;}
+  .nav-links{display:flex;gap:24px;flex-wrap:wrap;}
+  .nav-links a{color:rgba(245,242,238,0.6);text-decoration:none;font-size:13px;letter-spacing:1px;transition:color 0.2s;}
+  .nav-links a:hover,.nav-links a.active{color:var(--pink);}
+
+  .hero{background:var(--black);color:var(--white);padding:80px 60px 64px;}
+  .hero-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .hero-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,6vw,64px);line-height:1.05;margin-bottom:20px;}
+  .hero-title em{color:var(--pink);font-style:italic;}
+  .hero-sub{font-size:15px;color:rgba(245,242,238,0.6);max-width:520px;font-weight:300;line-height:1.7;}
+
+  .section{padding:80px 60px;}
+  .section-alt{background:var(--light);}
+  .section-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-bottom:16px;}
+  .section-title{font-family:'DM Serif Display',serif;font-size:clamp(26px,4vw,40px);line-height:1.1;margin-bottom:12px;}
+  .section-title em{color:var(--pink);font-style:italic;}
+  .section-body{font-size:14px;color:#555;max-width:600px;line-height:1.8;margin-bottom:48px;}
+
+  .nicho-block{margin-bottom:72px;}
+  .nicho-header{display:flex;align-items:center;gap:20px;margin-bottom:32px;padding-bottom:20px;border-bottom:2px solid var(--pink);}
+  .nicho-icon{font-size:36px;}
+  .nicho-title{font-family:'DM Serif Display',serif;font-size:32px;}
+  .nicho-who{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--pink);font-weight:600;margin-top:4px;}
+
+  .nicho-dores{background:var(--black);color:var(--white);padding:28px 32px;border-radius:4px;margin-bottom:24px;}
+  .nicho-dores h4{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:14px;font-weight:600;}
+  .nicho-dores ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+  .nicho-dores ul li{font-size:13px;color:rgba(245,242,238,0.75);padding-left:16px;position:relative;line-height:1.6;}
+  .nicho-dores ul li::before{content:'→';position:absolute;left:0;color:var(--pink);}
+
+  .preco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .preco-card{border:1px solid #DDD;border-radius:4px;overflow:hidden;}
+  .preco-card.destaque{border-color:var(--pink);border-width:2px;}
+  .preco-header{background:var(--black);color:var(--white);padding:18px 20px;}
+  .preco-card.destaque .preco-header{background:var(--pink);}
+  .preco-tier{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:0.6;margin-bottom:4px;}
+  .preco-label{font-family:'DM Serif Display',serif;font-size:18px;}
+  .preco-body{padding:16px 20px;}
+  .preco-volume{font-size:12px;color:#888;margin-bottom:6px;}
+  .preco-valor{font-size:20px;font-weight:600;color:var(--black);}
+  .preco-obs{font-size:11px;color:#aaa;margin-top:6px;font-style:italic;}
+
+  .footer{background:var(--black);color:var(--white);padding:40px 60px;text-align:center;}
+  .footer-logo{font-family:'DM Serif Display',serif;font-size:24px;margin-bottom:8px;}
+  .footer-logo span{color:var(--pink);}
+  .footer-logo em{color:var(--orange);font-style:normal;}
+  .footer-sub{font-size:12px;color:rgba(245,242,238,0.4);}
+
+  @media(max-width:768px){
+    .nav,.hero,.section,.footer{padding-left:28px;padding-right:28px;}
+    .nav{padding-top:16px;padding-bottom:16px;}
+    .preco-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <div class="nav-links">
+    <a href="bckstg_portfolio.html">Início</a>
+    <a href="bckstg_faq.html">FAQ</a>
+    <a href="bckstg_processo.html">Processo</a>
+    <a href="bckstg_nichos.html" class="active">Nichos</a>
+    <a href="bckstg_persona.html">Persona</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <p class="hero-label">Nichos de atuação</p>
+  <h1 class="hero-title">Cada mercado tem<br><em>sua linguagem.</em></h1>
+  <p class="hero-sub">A gente adapta o atendimento pra cada nicho porque sabe que um tatuador não fala igual a um dentista, e um dentista não fala igual a uma esteticista. Experiência personalizada pra cada cliente.</p>
+</div>
+
+<div class="section">
+
+  <!-- TATTOO -->
+  <div class="nicho-block">
+    <div class="nicho-header">
+      <span class="nicho-icon">🖋️</span>
+      <div>
+        <div class="nicho-title">Tattoo</div>
+        <div class="nicho-who">Tatuadores · Estúdios · Artistas</div>
+      </div>
+    </div>
+
+    <div class="nicho-dores">
+      <h4>Dores que a gente conhece bem</h4>
+      <ul>
+        <li>O direct e o WhatsApp cheios de orçamento e a agulha parada</li>
+        <li>Clientes que somem depois do orçamento sem dar retorno</li>
+        <li>Agenda aberta que vira caos por falta de confirmação</li>
+        <li>Guests em outras cidades sem ninguém pra organizar a logística</li>
+        <li>Tempo gasto respondendo a mesma dúvida mil vezes</li>
+      </ul>
+    </div>
+
+    <p style="font-size:13px;color:#666;margin-bottom:20px;line-height:1.7;">No nicho tattoo, o volume de mensagens varia muito. Por isso, o valor mensal se ajusta de acordo com a demanda real do artista.</p>
+
+    <div style="background:#f9f6f2;border-left:3px solid #E8427C;padding:18px 22px;border-radius:0 4px 4px 0;margin-bottom:28px;">
+      <p style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#E8427C;font-weight:600;margin-bottom:8px;">Incluído em todos os planos tattoo</p>
+      <p style="font-size:13px;color:#555;line-height:1.7;">Pré-atendimento com triagem de clientes, pós-atendimento com envio de cuidados pós-tattoo, orientações personalizadas e suporte com dúvidas durante a cicatrização. Nossa equipe tem treinamento interno sobre cuidados com tatuagem pra garantir que o cliente do artista receba uma experiência completa e profissional.</p>
+    </div>
+
+    <div class="preco-grid">
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Volume</div>
+          <div class="preco-label">Leve</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Até 15 mensagens/dia</div>
+          <div class="preco-valor">R$ 500 a R$ 800/mês</div>
+          <div class="preco-obs">Ideal pra artistas com agenda mais controlada</div>
+        </div>
+      </div>
+      <div class="preco-card destaque">
+        <div class="preco-header">
+          <div class="preco-tier">Volume</div>
+          <div class="preco-label">Médio</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">15 a 40 mensagens/dia</div>
+          <div class="preco-valor">R$ 800 a R$ 1.200/mês</div>
+          <div class="preco-obs">Pra quem tem movimento constante no direct</div>
+        </div>
+      </div>
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Volume</div>
+          <div class="preco-label">Alto</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Acima de 40 mensagens/dia</div>
+          <div class="preco-valor">R$ 1.200 a R$ 1.800/mês</div>
+          <div class="preco-obs">Artistas com alta demanda e agenda lotada</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAÚDE -->
+  <div class="nicho-block">
+    <div class="nicho-header">
+      <span class="nicho-icon">🩺</span>
+      <div>
+        <div class="nicho-title">Saúde</div>
+        <div class="nicho-who">Dentistas · Psicólogos · Nutricionistas · Fisioterapeutas</div>
+      </div>
+    </div>
+
+    <div class="nicho-dores">
+      <h4>Dores que a gente conhece bem</h4>
+      <ul>
+        <li>Pacientes sem retorno que ocupam horário e somem</li>
+        <li>Agenda desorganizada que gera conflito de horários</li>
+        <li>Tempo de consulta desperdiçado com questões administrativas</li>
+        <li>Falta de follow-up pós-consulta que faz perder a fidelização</li>
+        <li>WhatsApp profissional confundido com o pessoal</li>
+      </ul>
+    </div>
+
+    <div class="preco-grid">
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Essencial</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agendamento + confirmações</div>
+          <div class="preco-valor">R$ 500 a R$ 800/mês</div>
+          <div class="preco-obs">Pra consultórios com fluxo moderado</div>
+        </div>
+      </div>
+      <div class="preco-card destaque">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Completo</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agenda + retorno + orçamentos</div>
+          <div class="preco-valor">R$ 800 a R$ 1.200/mês</div>
+          <div class="preco-obs">Pra quem tem alto volume e precisa de suporte completo</div>
+        </div>
+      </div>
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Premium</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Tudo + redes sociais</div>
+          <div class="preco-valor">R$ 1.200 a R$ 2.000/mês</div>
+          <div class="preco-obs">Gestão completa dos bastidores</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BELEZA -->
+  <div class="nicho-block">
+    <div class="nicho-header">
+      <span class="nicho-icon">✨</span>
+      <div>
+        <div class="nicho-title">Beleza</div>
+        <div class="nicho-who">Esteticistas · Cabelereiros · Maquiadoras · Designers de Unhas</div>
+      </div>
+    </div>
+
+    <div class="nicho-dores">
+      <h4>Dores que a gente conhece bem</h4>
+      <ul>
+        <li>Cliente que chega sem hora e bagunça o dia todo</li>
+        <li>Cancelamento de última hora sem política clara</li>
+        <li>Fila de espera que ninguém gerencia direito</li>
+        <li>Direct do Instagram cheio de "quanto fica?" sem resposta</li>
+        <li>Tempo de atendimento perdido com agendamento manual</li>
+      </ul>
+    </div>
+
+    <div class="preco-grid">
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Essencial</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agendamento + confirmações</div>
+          <div class="preco-valor">R$ 500 a R$ 800/mês</div>
+          <div class="preco-obs">Pra profissionais autônomos</div>
+        </div>
+      </div>
+      <div class="preco-card destaque">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Completo</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agenda + orçamentos + retorno</div>
+          <div class="preco-valor">R$ 800 a R$ 1.200/mês</div>
+          <div class="preco-obs">Pra salões e profissionais com alta demanda</div>
+        </div>
+      </div>
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Premium</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Tudo + redes sociais</div>
+          <div class="preco-valor">R$ 1.200 a R$ 2.000/mês</div>
+          <div class="preco-obs">Gestão completa do negócio</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- EMPREENDEDORES -->
+  <div class="nicho-block">
+    <div class="nicho-header">
+      <span class="nicho-icon">🚀</span>
+      <div>
+        <div class="nicho-title">Empreendedores</div>
+        <div class="nicho-who">MEIs · Autônomos · Pequenos negócios · Infoprodutores</div>
+      </div>
+    </div>
+
+    <div class="nicho-dores">
+      <h4>Dores que a gente conhece bem</h4>
+      <ul>
+        <li>Fazer tudo sozinho e não conseguir escalar</li>
+        <li>Perder oportunidade por não responder rápido</li>
+        <li>Sem processo definido: cada cliente é atendido de um jeito</li>
+        <li>Misturar vida pessoal com profissional o tempo todo</li>
+        <li>Não saber o que delegar nem como começar</li>
+      </ul>
+    </div>
+
+    <div class="preco-grid">
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Start</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agenda + confirmações</div>
+          <div class="preco-valor">R$ 500 a R$ 800/mês</div>
+          <div class="preco-obs">Pra quem tá começando a delegar</div>
+        </div>
+      </div>
+      <div class="preco-card destaque">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Crescimento</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Atendimento + agenda + orçamentos + retorno</div>
+          <div class="preco-valor">R$ 800 a R$ 1.200/mês</div>
+          <div class="preco-obs">Pra quem quer crescer sem perder qualidade</div>
+        </div>
+      </div>
+      <div class="preco-card">
+        <div class="preco-header">
+          <div class="preco-tier">Plano</div>
+          <div class="preco-label">Escala</div>
+        </div>
+        <div class="preco-body">
+          <div class="preco-volume">Tudo + redes sociais</div>
+          <div class="preco-valor">R$ 1.200 a R$ 2.000/mês</div>
+          <div class="preco-obs">Suporte completo pra negócios em expansão</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="footer-logo"><span>BCK</span><em>STG</em>.CO</div>
+  <p class="footer-sub">@bckstg.co · @brurescer · @tati.inked · @jujumoriorg</p>
+</div>
+
+</body>
+</html>
